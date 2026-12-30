@@ -1,0 +1,9 @@
+{
+  "name": "light-houses-grid",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "light-houses-grid": "node node/light_houses_grid_server.mjs",
+    "light-houses-grid:dev": "node --watch node/light_houses_grid_server.mjs"
+  }
+}
